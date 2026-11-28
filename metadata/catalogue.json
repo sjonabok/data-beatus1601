@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-beatus1601",
+  "source_url": "https://archive.org/details/MAB31962000727465Images",
+  "object": {
+    "title": "Schön neues Modelbuch",
+    "publisher": "Heirs of Romanus Beatus, Georg Beatus and Johann Ludwig Bitsch",
+    "place": "Frankfurt am Main",
+    "year": "1601",
+    "holder": "Sterling and Francine Clark Art Institute Library",
+    "accession": "31962000727465 (Mary Ann Beinecke Decorative Art Collection)"
+  },
+  "overview": {
+    "catalogue_note": "The survey link beatus1601schonclark is only a pointer; the scan is MAB31962000727465Images. Plates n5 to n100 and n158 to n198 are reticella lace (not read); counted white-line plates n102 to n156 and n200 to n206 are read."
+  },
+  "dataset_catalogue": {
+    "code": "beatus1601",
+    "title": "Schön neues Modelbuch",
+    "author": "",
+    "publisher": "Heirs of Romanus Beatus, Georg Beatus and Johann Ludwig Bitsch",
+    "place": "Frankfurt am Main",
+    "country": "Germany",
+    "year": "1601",
+    "year_note": "Lotz 40; copy lacks title page",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "Sterling and Francine Clark Art Institute Library",
+    "holder_place": "Williamstown, MA",
+    "accession": "31962000727465 (Mary Ann Beinecke Decorative Art Collection)",
+    "record_url": "https://archive.org/details/MAB31962000727465Images",
+    "rights": "Public domain work (1601); Clark scan",
+    "rights_source": "Clark's pointer record (beatus1601schonclark) lists CC BY-NC-SA 4.0; only extracted grids are published",
+    "images": "210",
+    "chart_plates": "",
+    "notes": "The survey link beatus1601schonclark is only a pointer; the scan is MAB31962000727465Images. Plates n5 to n100 and n158 to n198 are reticella lace (not read); counted white-line plates n102 to n156 and n200 to n206 are read.",
+    "lat": "50.1109",
+    "lon": "8.6821",
+    "status": "partly digitised (54 charts)",
+    "first_edition": "1601",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/MAB31962000727465Images",
+      "role": "Source record for this copy"
+    },
+    {
+      "url": "https://archive.org/metadata/MAB31962000727465Images",
+      "role": "Archive item metadata"
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [],
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "not_available_in_consulted_records"
+  }
+}
