@@ -2,7 +2,7 @@
 
 This draft contains 54 existing Sjónabók grids. The chart ledger contains 4 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-beatus1601/)
+- [Browse and download TXT grids](https://sjonabok.github.io/data-beatus1601/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/MAB31962000727465Images)
 
